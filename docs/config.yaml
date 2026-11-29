@@ -44,7 +44,6 @@ proxy-groups:
       - 🇩🇪 德国节点
       - 🇫🇷 法国节点
       - 🇬🇧 英国节点
-      - 🇮🇹 意大利节点
       - 🇳🇱 荷兰节点
       - 🌍 其他地区
       - 🔯 故障转移
@@ -127,14 +126,6 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
-  - name: 🇮🇹 意大利节点
-    type: url-test
-    use:
-      - ConfigForge
-    filter: '(?i)^\[IT\]'
-    url: https://cp.cloudflare.com/generate_204
-    interval: 300
-    tolerance: 50
   - name: 🇳🇱 荷兰节点
     type: url-test
     use:
@@ -147,7 +138,7 @@ proxy-groups:
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[(AE|AT|BG|BR|CH|ES|IN|KR|KZ|MY|PL|RU|SC|SE|UA|UN|ZA)\]'
+    filter: '(?i)^\[(AT|BG|BY|CH|CZ|ES|FI|IE|IN|IT|KR|KZ|PL|RU|SC|SE|TH|UA|UN|ZA)\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
