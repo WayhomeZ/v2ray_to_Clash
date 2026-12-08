@@ -62,6 +62,14 @@ proxies:
     path: /---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/NLSs---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN/---@MiTiVPN---@MiTiVPN
     headers:
       Host: ssl.fastly.com
+- name: '[DE] ️ ShatakVPN 651656'
+  server: "178.105.180.142"
+  port: 4443
+  type: vmess
+  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  alterId: 0
+  cipher: auto
+  tls: false
 - name: '[FR] ️ ShatakVPN 361571'
   server: "62.210.124.146"
   port: 22000
@@ -176,6 +184,14 @@ proxies:
   password: CnVfXXvMzh
   sni: hys13.wba-pn.ru
   skip-cert-verify: true
+- name: '[US] ️ ShatakVPN 816028'
+  server: "144.31.93.173"
+  port: 443
+  type: hysteria2
+  ports: 443
+  password: umnDU7jgFYUjpVjVM2sW9HL0rRYLJNgzVwRu2HzWEhyZKkRx
+  sni: germany1.h2corp.local
+  skip-cert-verify: true
 - name: '[US] ️ ShatakVPN 292866'
   server: "31.76.71.63"
   port: 443
@@ -196,12 +212,6 @@ proxies:
   type: ss
   cipher: chacha20-ietf-poly1305
   password: eDfN7SODQceIOmIAbtJJtK
-- name: '[US] ️ ShatakVPN 878140'
-  server: "200.102.179.179"
-  port: 8388
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
 - name: '[US] ️ ShatakVPN 925423'
   server: "67.220.85.46"
   port: 18000
@@ -1001,6 +1011,12 @@ proxies:
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[GB] ️ ShatakVPN 674868'
+  server: "198.244.201.129"
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[US] ️ ShatakVPN 286319'
   server: "38.22.17.139"
   port: 19999
@@ -1038,6 +1054,19 @@ proxies:
     path: /e0856508-d693-450a-a099-455091dc4f25-vm
     headers:
       Host: 161.33.20.255
+- name: '[JP] ️ ShatakVPN 107757'
+  server: "168.110.63.247"
+  port: 8081
+  type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  tls: false
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 168.110.63.247
 - name: '[US] ️ ShatakVPN 893985'
   server: "208.103.161.5"
   port: 443
@@ -1306,19 +1335,6 @@ proxies:
     path: /
     headers:
       Host: lucky-sky-0104.alvlirm444.workers.dev
-- name: '[DE] ️ ShatakVPN 496987'
-  server: "144.31.125.60"
-  port: 443
-  type: vless
-  tls: true
-  uuid: 9015f0bc-2053-4ca1-9b9b-a018b97b32d2
-  servername: www.intel.com
-  host: www.intel.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: SVgtyuD9khylgHuB0treGekxVSHPOS-wPZTNHUf6zj8
-    short-id: 85c86a9863
-  client-fingerprint: random
 - name: '[DE] ️ ShatakVPN 755491'
   server: "153.52.85.198"
   port: 443
@@ -1558,6 +1574,32 @@ proxies:
     public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
     short-id: 123abcdf
   client-fingerprint: random
+- name: '[DE] ️ ShatakVPN 749251'
+  server: "202.61.246.28"
+  port: 443
+  type: vless
+  tls: true
+  uuid: 4b1f802a-1004-4ab1-8f8a-a44c0cb70f87
+  servername: www.apple.com
+  host: www.apple.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: rrpk5WSvxhvJQeXsGHN74r9umdeyrp76BkkPDjAgBDM
+    short-id: d7f53772804d2cd0
+  client-fingerprint: random
+- name: '[GB] ️ ShatakVPN 616529'
+  server: "138.124.125.193"
+  port: 10444
+  type: vless
+  tls: true
+  uuid: e57ce64d-5a1a-4a90-96df-9e1bd3ad26e4
+  servername: ads.x5.ru
+  host: ads.x5.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo
+    short-id: 8debcf36f1cc69ff
+  client-fingerprint: random
 - name: '[FI] ️ ShatakVPN 277981'
   server: "46.62.152.237"
   port: 8009
@@ -1591,6 +1633,19 @@ proxies:
     headers:
       Host: wsnl24.wba-pn.ru
   skip-cert-verify: false
+- name: '[DE] ️ ShatakVPN 656049'
+  server: "31.56.18.99"
+  port: 443
+  type: vless
+  tls: true
+  uuid: 0ef68b29-266e-4e0a-b935-eaa02975a439
+  servername: play.cloudconsole.ru
+  host: play.cloudconsole.ru
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: RtoBkG8dr6pam2Z7bskxQxSlw17C1pDfzYeafDo2nG8
+    short-id: d16188300cd57a53
+  client-fingerprint: random
 - name: '[SE] ️ ShatakVPN 822284'
   server: "94.185.83.38"
   port: 443
@@ -2058,19 +2113,6 @@ proxies:
     public-key: OMw1bo_JwLG61eycCxczLlK4BUViVp4SHcD8eh2Aol4
     short-id: 4ef4b7e137b38248
   client-fingerprint: random
-- name: '[SG] ️ ShatakVPN 374647'
-  server: "45.32.126.249"
-  port: 443
-  type: vless
-  tls: true
-  uuid: 96288035-2526-4bc6-83f2-efbe3814d6c3
-  servername: www.microsoft.com
-  host: www.microsoft.com
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 4ZGbaBrIMTMJtJCzU-vyyLPT1nMVXSEadUYdxL6jQUk
-    short-id: aac3e885ab704d81
-  client-fingerprint: random
 - name: '[US] ️ ShatakVPN 257623'
   server: "47.251.25.74"
   port: 443
@@ -2112,6 +2154,28 @@ proxies:
   reality-opts:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
+  client-fingerprint: random
+- name: '[US] ️ ShatakVPN 363512'
+  server: "38.207.178.28"
+  port: 20086
+  type: vless
+  tls: true
+  uuid: 11a2709f-a1aa-4b97-9212-4d5cb0c83e53
+  servername: www.paypal.com
+  host: www.paypal.com
+  flow: xtls-rprx-vision
+- name: '[JP] ️ ShatakVPN 197875'
+  server: "140.238.55.215"
+  port: 46935
+  type: vless
+  tls: true
+  uuid: 7a87d516-058e-495a-bc09-e527178639b4
+  servername: yahoo.com
+  host: yahoo.com
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: MmzrzoNr4muOhgi1ZAmzHbuciiKTWeu3hoi66Rp8Ai4
+    short-id: e582410c5e3ccd68
   client-fingerprint: random
 - name: '[HK] ️ ShatakVPN 428337'
   server: "156.226.168.221"
