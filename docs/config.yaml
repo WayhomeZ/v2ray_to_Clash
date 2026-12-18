@@ -47,6 +47,7 @@ proxy-groups:
       - 🇩🇪 德国节点
       - 🇫🇷 法国节点
       - 🇬🇧 英国节点
+      - 🇮🇹 意大利节点
       - 🇰🇷 韩国节点
       - 🇳🇱 荷兰节点
       - 🇵🇱 波兰节点
@@ -157,6 +158,14 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
+  - name: 🇮🇹 意大利节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[IT\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
   - name: 🇰🇷 韩国节点
     type: url-test
     use:
@@ -201,7 +210,7 @@ proxy-groups:
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[(AE|AU|BD|BG|BR|CZ|DK|EE|EG|ES|FI|HR|HU|ID|IE|IN|IT|KH|KZ|LK|LT|LU|LV|MD|MY|NO|NP|NZ|PH|PT|RO|RU|SC|SK|TH|TJ|TR|UN|ZA)\]'
+    filter: '(?i)^\[(AE|AR|AU|BD|BG|BR|CZ|DK|EE|EG|ES|FI|HR|HU|ID|IE|IN|KH|KZ|LK|LT|LU|LV|MD|MY|NO|NP|NZ|PH|PT|RO|RS|RU|SC|SK|TH|TJ|TR|UN|ZA)\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
