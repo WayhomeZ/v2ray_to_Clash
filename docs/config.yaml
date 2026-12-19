@@ -52,6 +52,7 @@ proxy-groups:
       - 🇮🇹 意大利节点
       - 🇳🇱 荷兰节点
       - 🇵🇱 波兰节点
+      - 🇸🇪 瑞典节点
       - 🇹🇷 土耳其节点
       - 🇺🇦 乌克兰节点
       - 🌍 其他地区
@@ -199,6 +200,14 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
+  - name: 🇸🇪 瑞典节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[SE\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
   - name: 🇹🇷 土耳其节点
     type: url-test
     use:
@@ -219,7 +228,7 @@ proxy-groups:
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[(AR|AU|BD|BG|BR|CL|CO|CZ|DK|EE|EG|FI|HR|HU|ID|IE|IL|IN|IS|KR|KZ|LK|LT|LU|LV|MD|MY|NO|NP|NZ|PH|PT|RO|RS|SC|SE|SK|TH|TJ|TM|UN|ZA)\]'
+    filter: '(?i)^\[(AR|AU|BD|BG|BR|CL|CO|CZ|DK|EE|EG|FI|HR|HU|ID|IE|IL|IN|IS|KR|KZ|LK|LT|LU|LV|MD|MY|NO|NP|NZ|PH|PT|RO|RS|SC|SK|TH|TJ|TM|UN|ZA)\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
