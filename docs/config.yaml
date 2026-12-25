@@ -43,6 +43,7 @@ proxy-groups:
       - 🇦🇪 阿联酋节点
       - 🇦🇹 奥地利节点
       - 🇧🇪 比利时节点
+      - 🇧🇷 巴西节点
       - 🇨🇦 加拿大节点
       - 🇨🇭 瑞士节点
       - 🇩🇪 德国节点
@@ -50,7 +51,10 @@ proxy-groups:
       - 🇫🇮 芬兰节点
       - 🇫🇷 法国节点
       - 🇬🇧 英国节点
+      - 🇮🇪 爱尔兰节点
+      - 🇮🇸 冰岛节点
       - 🇮🇹 意大利节点
+      - 🇰🇷 韩国节点
       - 🇳🇱 荷兰节点
       - 🇵🇱 波兰节点
       - 🇸🇪 瑞典节点
@@ -128,6 +132,14 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
+  - name: 🇧🇷 巴西节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[BR\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
   - name: 🇨🇦 加拿大节点
     type: url-test
     use:
@@ -184,11 +196,35 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
+  - name: 🇮🇪 爱尔兰节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[IE\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇮🇸 冰岛节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[IS\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
   - name: 🇮🇹 意大利节点
     type: url-test
     use:
       - ConfigForge
     filter: '(?i)^\[IT\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇰🇷 韩国节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[KR\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
@@ -228,7 +264,7 @@ proxy-groups:
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[(AR|AU|BD|BG|BR|CL|CO|CZ|DK|EE|EG|HR|HU|ID|IE|IL|IN|IS|KR|KZ|LK|LU|LV|MD|MX|MY|NG|NO|NP|NZ|PE|PH|PT|RO|RS|RU|SC|SK|TH|TJ|TM|TR|UN|VN|ZA)\]'
+    filter: '(?i)^\[(AL|AR|AU|BD|BG|CL|CO|CZ|DK|EE|EG|HR|HU|ID|IL|IN|LK|LU|LV|MD|MX|MY|NG|NO|NP|NZ|PE|PH|PT|RO|RS|RU|SC|SK|TH|TJ|TM|TR|UN|ZA)\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
