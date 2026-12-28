@@ -40,17 +40,21 @@ proxy-groups:
       - 🇯🇵 日本节点
       - 🇸🇬 狮城节点
       - 🇺🇸 美国节点
+      - 🇦🇪 阿联酋节点
       - 🇧🇪 比利时节点
       - 🇨🇦 加拿大节点
       - 🇨🇭 瑞士节点
       - 🇩🇪 德国节点
+      - 🇫🇮 芬兰节点
       - 🇫🇷 法国节点
       - 🇬🇧 英国节点
       - 🇮🇹 意大利节点
-      - 🇰🇷 韩国节点
+      - 🇰🇿 哈萨克斯坦节点
       - 🇱🇺 卢森堡节点
+      - 🇲🇽 墨西哥节点
       - 🇳🇱 荷兰节点
       - 🇸🇪 瑞典节点
+      - 🇹🇯 TJ节点
       - 🇺🇦 乌克兰节点
       - 🌍 其他地区
       - 🔯 故障转移
@@ -101,6 +105,14 @@ proxy-groups:
     interval: 300
     tolerance: 50
 
+  - name: 🇦🇪 阿联酋节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[AE\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
   - name: 🇧🇪 比利时节点
     type: url-test
     use:
@@ -133,6 +145,14 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
+  - name: 🇫🇮 芬兰节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[FI\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
   - name: 🇫🇷 法国节点
     type: url-test
     use:
@@ -157,11 +177,11 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
-  - name: 🇰🇷 韩国节点
+  - name: 🇰🇿 哈萨克斯坦节点
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[KR\]'
+    filter: '(?i)^\[KZ\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
@@ -170,6 +190,14 @@ proxy-groups:
     use:
       - ConfigForge
     filter: '(?i)^\[LU\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇲🇽 墨西哥节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[MX\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
@@ -189,6 +217,14 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
+  - name: 🇹🇯 TJ节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[TJ\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
   - name: 🇺🇦 乌克兰节点
     type: url-test
     use:
@@ -201,7 +237,7 @@ proxy-groups:
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[(AE|AR|AT|AU|BD|BG|BR|CL|CO|CZ|DK|EG|ES|FI|GR|HR|HU|ID|IE|IL|IS|KH|KZ|LT|LV|MD|MX|MY|NG|NO|NZ|PE|PH|PL|PT|RO|RS|RU|SC|SK|TH|TJ|TM|TR|UN|VN|ZA)\]'
+    filter: '(?i)^\[(AR|AT|AU|BD|BG|BR|CL|CO|CZ|DK|EE|EG|ES|GR|HR|HU|ID|IE|IL|IN|IS|KH|KR|LK|LT|LV|MD|NG|NO|NP|NZ|PE|PL|PT|RO|RS|RU|SC|SK|TH|TM|TR|UN|ZA)\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
