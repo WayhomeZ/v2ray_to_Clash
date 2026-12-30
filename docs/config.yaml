@@ -43,6 +43,7 @@ proxy-groups:
       - 🇦🇪 阿联酋节点
       - 🇦🇹 奥地利节点
       - 🇧🇪 比利时节点
+      - 🇧🇬 保加利亚节点
       - 🇧🇷 巴西节点
       - 🇨🇦 加拿大节点
       - 🇨🇭 瑞士节点
@@ -53,7 +54,10 @@ proxy-groups:
       - 🇬🇧 英国节点
       - 🇮🇹 意大利节点
       - 🇰🇷 韩国节点
+      - 🇱🇻 拉脱维亚节点
+      - 🇲🇽 墨西哥节点
       - 🇳🇱 荷兰节点
+      - 🇳🇴 挪威节点
       - 🇷🇴 罗马尼亚节点
       - 🇸🇪 瑞典节点
       - 🇺🇦 乌克兰节点
@@ -127,6 +131,14 @@ proxy-groups:
     use:
       - ConfigForge
     filter: '(?i)^\[BE\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇧🇬 保加利亚节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[BG\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
@@ -210,11 +222,35 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
+  - name: 🇱🇻 拉脱维亚节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[LV\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇲🇽 墨西哥节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[MX\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
   - name: 🇳🇱 荷兰节点
     type: url-test
     use:
       - ConfigForge
     filter: '(?i)^\[NL\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇳🇴 挪威节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[NO\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
@@ -246,7 +282,7 @@ proxy-groups:
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[(AR|AU|BD|BG|CL|CO|CZ|DK|EE|EG|GR|HR|HU|ID|IE|IL|IN|IR|IS|KH|KZ|LK|LT|LU|LV|MD|MX|MY|NG|NO|NP|NZ|PE|PH|PL|PT|RS|RU|SC|SK|TH|TJ|TM|TR|UN|ZA)\]'
+    filter: '(?i)^\[(AR|AU|BD|CL|CO|CZ|DK|EE|EG|GR|HR|HU|ID|IE|IL|IN|IS|KH|KZ|LK|LT|LU|MD|MY|NG|NP|NZ|PE|PH|PL|PT|RS|RU|SC|SK|TH|TJ|TM|TR|UN|ZA)\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
