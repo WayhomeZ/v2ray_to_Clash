@@ -51,12 +51,13 @@ proxy-groups:
       - 🇪🇸 西班牙节点
       - 🇫🇷 法国节点
       - 🇬🇧 英国节点
+      - 🇮🇳 印度节点
       - 🇮🇹 意大利节点
       - 🇰🇷 韩国节点
       - 🇱🇺 卢森堡节点
       - 🇲🇽 墨西哥节点
       - 🇳🇱 荷兰节点
-      - 🇵🇱 波兰节点
+      - 🇳🇴 挪威节点
       - 🇵🇹 葡萄牙节点
       - 🇷🇺 俄罗斯节点
       - 🇸🇪 瑞典节点
@@ -199,6 +200,14 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
+  - name: 🇮🇳 印度节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[IN\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
   - name: 🇮🇹 意大利节点
     type: url-test
     use:
@@ -239,11 +248,11 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
-  - name: 🇵🇱 波兰节点
+  - name: 🇳🇴 挪威节点
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[PL\]'
+    filter: '(?i)^\[NO\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
@@ -291,7 +300,7 @@ proxy-groups:
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[(AL|AR|AU|BD|CL|CO|CZ|DK|EE|EG|FI|GR|HR|HU|ID|IE|IL|IN|IS|KH|KZ|LK|LT|LV|MD|MY|NG|NO|NP|NZ|PE|PH|RO|RS|SA|SC|SK|TH|TJ|TM|UN)\]'
+    filter: '(?i)^\[(AR|AU|BD|CL|CO|CZ|DK|EE|EG|FI|GR|HR|HU|ID|IE|IL|IS|KH|KZ|LK|LT|LV|MD|MY|NG|NP|NZ|PE|PH|PL|RO|RS|SC|SK|TH|TJ|TM|UN)\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
