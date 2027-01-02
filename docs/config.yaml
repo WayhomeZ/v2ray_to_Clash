@@ -49,17 +49,17 @@ proxy-groups:
       - 🇨🇭 瑞士节点
       - 🇩🇪 德国节点
       - 🇪🇸 西班牙节点
+      - 🇫🇮 芬兰节点
       - 🇫🇷 法国节点
       - 🇬🇧 英国节点
       - 🇮🇳 印度节点
       - 🇮🇹 意大利节点
       - 🇰🇷 韩国节点
-      - 🇱🇺 卢森堡节点
-      - 🇲🇽 墨西哥节点
+      - 🇱🇻 拉脱维亚节点
       - 🇳🇱 荷兰节点
-      - 🇳🇴 挪威节点
       - 🇵🇱 波兰节点
       - 🇷🇴 罗马尼亚节点
+      - 🇷🇺 俄罗斯节点
       - 🇸🇪 瑞典节点
       - 🇺🇦 乌克兰节点
       - 🇿🇦 南非节点
@@ -184,6 +184,14 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
+  - name: 🇫🇮 芬兰节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[FI\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
   - name: 🇫🇷 法国节点
     type: url-test
     use:
@@ -224,19 +232,11 @@ proxy-groups:
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
-  - name: 🇱🇺 卢森堡节点
+  - name: 🇱🇻 拉脱维亚节点
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[LU\]'
-    url: https://cp.cloudflare.com/generate_204
-    interval: 300
-    tolerance: 50
-  - name: 🇲🇽 墨西哥节点
-    type: url-test
-    use:
-      - ConfigForge
-    filter: '(?i)^\[MX\]'
+    filter: '(?i)^\[LV\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
@@ -245,14 +245,6 @@ proxy-groups:
     use:
       - ConfigForge
     filter: '(?i)^\[NL\]'
-    url: https://cp.cloudflare.com/generate_204
-    interval: 300
-    tolerance: 50
-  - name: 🇳🇴 挪威节点
-    type: url-test
-    use:
-      - ConfigForge
-    filter: '(?i)^\[NO\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
@@ -269,6 +261,14 @@ proxy-groups:
     use:
       - ConfigForge
     filter: '(?i)^\[RO\]'
+    url: https://cp.cloudflare.com/generate_204
+    interval: 300
+    tolerance: 50
+  - name: 🇷🇺 俄罗斯节点
+    type: url-test
+    use:
+      - ConfigForge
+    filter: '(?i)^\[RU\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
@@ -300,7 +300,7 @@ proxy-groups:
     type: url-test
     use:
       - ConfigForge
-    filter: '(?i)^\[(AL|AR|AU|BD|CL|CO|CZ|DK|EE|EG|FI|GR|HR|HU|ID|IE|IL|IS|KH|KZ|LK|LT|LV|MD|MY|NG|NP|NZ|PH|PT|RS|RU|SC|SK|TH|TJ|TM|TR|UN)\]'
+    filter: '(?i)^\[(AL|AR|AU|BD|CL|CO|CZ|DK|EE|EG|GR|HR|HU|ID|IE|IL|IS|KH|KZ|LK|LT|LU|MD|MX|MY|NG|NO|NP|NZ|PH|PT|RS|SA|SC|SK|TH|TJ|TM|TR|UN)\]'
     url: https://cp.cloudflare.com/generate_204
     interval: 300
     tolerance: 50
